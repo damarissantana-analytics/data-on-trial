@@ -65,3 +65,63 @@ Use este modelo para documentar cada tabela de captura. Copie o arquivo, renomei
 | Versão | Data | Alteração | Aprovado por (cargo) |
 |---|---|---|---|
 | 1.0 | 05/12/2026 | Versão inicial | — |
+| 1.1 | 05/12/2026 | Inclusão da Tabela de registro de ações | — |
+
+---
+
+# Tabela de registro de ações
+
+Registra as ações (eventos, palestras, cursos e campanhas) promovidas pelas áreas e colegiados e alimenta os indicadores de diversidade e de sustentabilidade. Os dados publicados neste repositório são fictícios e foram gerados por [`scripts/gerar_dados_ficticios.py`](../scripts/gerar_dados_ficticios.py), no arquivo [`data/registro_acoes_ficticio.csv`](../data/registro_acoes_ficticio.csv).
+
+## Identificação
+
+| Item | Descrição |
+|---|---|
+| **Nome da tabela** | `registro_acoes` |
+| **Descrição** | Uma linha por ação realizada ou planejada, com o palestrante responsável |
+| **Ferramenta de coleta** | Microsoft Lists |
+| **Local de armazenamento** | Site da área de sustentabilidade no SharePoint |
+| **Área responsável (dono do dado)** | Colegiado que promove a ação |
+| **Periodicidade** | Contínua (registro a cada ação) |
+| **Consumidores** | Painel de metas em Power BI |
+| **Classificação (LGPD)** | Contém dados pessoais e dados pessoais sensíveis (ver `sexo` e `raca`) |
+
+## Colunas
+
+| Coluna | Tipo | Descrição | Valores permitidos | Obrigatória |
+|---|---|---|---|---|
+| `indice` | Inteiro | Número sequencial do registro | Inteiro positivo, único | Sim |
+| `tipo_evento` | Escolha | Tipo da ação | Palestra; Roda de conversa; Oficina; Webinar; Seminário; Curso | Sim |
+| `formato` | Escolha | Forma de participação | Presencial; On-line; Híbrido | Sim |
+| `tema_evento` | Escolha | Tema principal da ação | Equidade de gênero; Igualdade racial; Inclusão de pessoas com deficiência; Diversidade LGBTQIA+; Saúde mental e bem-estar; Prevenção ao assédio; Etarismo e gerações; Sustentabilidade ambiental; Consumo consciente | Sim |
+| `descricao` | Texto | Resumo da ação, até 500 caracteres | — | Sim |
+| `data_inicio` | Data | Data de início (AAAA-MM-DD) | — | Sim |
+| `data_final` | Data | Data de término (AAAA-MM-DD); igual a `data_inicio` em ações de um dia | Igual ou posterior a `data_inicio` | Sim |
+| `colegiado` | Escolha | Colegiado que promove a ação | Comitê de Diversidade; Comitê de Equidade de Gênero e Raça; Comissão de Acessibilidade; Comitê de Saúde e Bem-estar; Comitê de Sustentabilidade | Sim |
+| `unidade` | Escolha | Unidade onde a ação ocorre ou que a organiza | Unidade A a Unidade F (nomes genéricos) | Sim |
+| `nome_palestrante` | Texto | Nome de quem conduz a ação. **Dado pessoal.** Nos dados do repositório, nomes totalmente fictícios | — | Sim |
+| `sexo` | Escolha | Sexo declarado pela pessoa palestrante. **Dado pessoal sensível (LGPD), coletado com a finalidade de compor indicadores de diversidade** | Feminino; Masculino; Prefere não informar | Sim |
+| `raca` | Escolha | Cor ou raça autodeclarada (categorias do IBGE). **Dado pessoal sensível (LGPD), coletado com a finalidade de compor indicadores de diversidade** | Branca; Preta; Parda; Amarela; Indígena; Prefere não informar | Sim |
+| `id_palestrante` | Texto | Código mascarado da pessoa palestrante, usado no lugar de documentos pessoais. Nunca usar CPF | `PAL-` + 4 dígitos (ex.: PAL-0001) | Sim |
+| `colaborador_interno` | Escolha | Indica se a pessoa palestrante é colaboradora da organização | Sim; Não | Sim |
+| `link_acesso` | Link | Endereço da transmissão ou sala virtual | URL; no repositório, somente `https://exemplo.com/...` | Sim, se `formato` for On-line ou Híbrido; vazio se Presencial |
+| `link_programacao` | Link | Página com a programação da ação | URL; no repositório, somente `https://exemplo.com/...` | Não |
+| `integra_campanha` | Escolha | Indica se a ação faz parte de uma campanha temática | Sim; Não | Sim |
+| `campanha` | Escolha | Campanha à qual a ação pertence | Março das Mulheres; Semana do Meio Ambiente; Mês do Orgulho; Agosto Lilás; Setembro Amarelo; Setembro Verde; Novembro Negro | Sim, se `integra_campanha` = Sim; vazio se Não |
+| `situacao` | Escolha | Situação da ação | Agendado; Em andamento; Realizado; Adiado; Cancelado | Sim |
+
+## Regras de coerência
+
+- `data_final` é igual ou posterior a `data_inicio`.
+- `campanha` só é preenchida quando `integra_campanha` = Sim.
+- `link_acesso` só é preenchido quando `formato` é On-line ou Híbrido.
+- Webinar tem sempre `formato` On-line.
+- `situacao` acompanha as datas: ações futuras ficam Agendado, Adiado ou Cancelado; ações em curso, Em andamento; ações passadas, Realizado, Adiado ou Cancelado.
+- O mesmo `id_palestrante` sempre traz o mesmo nome, sexo, raça e vínculo.
+
+## Cuidados de LGPD
+
+- `sexo` e `raca` são dados pessoais sensíveis (art. 5º, II, da LGPD). São coletados apenas para compor indicadores de diversidade, com autodeclaração e a opção "Prefere não informar".
+- Os indicadores são divulgados de forma agregada, sem identificar pessoas.
+- `id_palestrante` é um código interno mascarado; documentos pessoais (como CPF) não são coletados nesta tabela.
+- O acesso à tabela com dados reais fica restrito às pessoas responsáveis pela coleta e pela validação.

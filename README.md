@@ -96,6 +96,16 @@ O principal resultado até agora é a base: as áreas responsáveis aprovaram um
 
 ---
 
+## Dados
+
+Os dados deste repositório são **fictícios**. O arquivo [`data/registro_acoes_ficticio.csv`](data/registro_acoes_ficticio.csv) tem 150 registros gerados pelo script [`scripts/gerar_dados_ficticios.py`](scripts/gerar_dados_ficticios.py), que segue a mesma estrutura da tabela real de coleta, descrita no [dicionário de dados](docs/dicionario-de-dados.md#tabela-de-registro-de-ações). O script usa uma semente fixa, então gera sempre o mesmo resultado:
+
+```
+python scripts/gerar_dados_ficticios.py
+```
+
+Cuidados de LGPD: os nomes de palestrantes são inventados, cada pessoa é identificada por um código mascarado (`PAL-0001`) e não há CPF nem outros documentos. Sexo e raça são tratados como dados pessoais sensíveis, usados apenas para indicadores de diversidade. Unidades, colegiados e links (`https://exemplo.com/...`) são genéricos e não identificam nenhuma instituição real.
+
 ## Estrutura do repositório
 
 ```
@@ -105,9 +115,11 @@ data-on-trial/
 │   ├── roadmap.md                # Roteiro de transformação em três camadas
 │   └── dicionario-de-dados.md    # Modelo de dicionário de dados
 ├── data/
+│   ├── registro_acoes_ficticio.csv  # Dados fictícios da tabela de registro de ações
 │   ├── raw/                      # Dados brutos (não versionados)
 │   └── processed/                # Dados tratados (não versionados)
-└── scripts/                      # Scripts de coleta, tratamento e análise
+└── scripts/
+    └── gerar_dados_ficticios.py  # Gera o CSV fictício
 ```
 
 Nenhum dado real da organização é publicado neste repositório.
