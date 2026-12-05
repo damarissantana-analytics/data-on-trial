@@ -57,17 +57,17 @@ Após validar o modelo com as primeiras áreas, estou escalando a estrutura de c
 
 ### Abordagem técnica
 
-O fluxo de dados foi desenhado em quatro camadas, usando ferramentas já disponíveis no ambiente Microsoft 365, sem custo adicional:
+O fluxo de dados foi desenhado em quatro camadas, usando ferramentas já disponíveis no ambiente Microsoft 365 e a linguagem R, que é software livre, sem custo adicional:
 
 ```
-Coleta  ──►  Armazenamento  ──►  Controle  ──►  Visualização
-(Lists/Excel)   (SharePoint)     (Lists/Power Automate)   (Power BI)
+Coleta  ──►  Armazenamento  ──►  Controle  ──►  Visualização e análise
+(Lists/Excel)   (SharePoint)     (Lists/Power Automate)   (Power BI, R/Shiny)
 ```
 
 1. **Coleta:** formulários estruturados em Microsoft Lists e planilhas Excel padronizadas, com campos definidos e validação na entrada.
 2. **Armazenamento:** repositório central no SharePoint, como fonte única da verdade.
 3. **Controle:** Lists para acompanhamento de prazos e entregas, com previsão de automação via Power Automate.
-4. **Visualização:** painel em Power BI lendo diretamente as tabelas de captura e mostrando o atingimento de cada meta.
+4. **Visualização e análise:** painel em Power BI lendo diretamente as tabelas de captura e mostrando o atingimento de cada meta, e análise dos dados em linguagem R com painel interativo em Shiny (próxima etapa).
 
 | Ferramenta | Papel no fluxo |
 |---|---|
@@ -76,6 +76,10 @@ Coleta  ──►  Armazenamento  ──►  Controle  ──►  Visualização
 | SharePoint | Repositório central dos dados |
 | Power Automate | Automação de lembretes e fluxos (próxima etapa) |
 | Power BI | Painel de acompanhamento de metas |
+| Linguagem R | Análise dos dados coletados (próxima etapa) |
+| Shiny (R) | Painel interativo de análise dos indicadores (próxima etapa) |
+
+Este portfólio reproduz o caso real com dados fictícios: a **linguagem R** gera os dados com a mesma estrutura da coleta ([`scripts/gerar_dados_ficticios.R`](scripts/gerar_dados_ficticios.R)), e o painel em **Shiny** é construído sobre eles, sem expor nenhuma informação real.
 
 A estrutura dos campos coletados segue o [modelo de dicionário de dados](docs/dicionario-de-dados.md).
 
@@ -93,6 +97,7 @@ O principal resultado até agora é a base: as áreas responsáveis aprovaram um
 
 - [ ] Colocar a coleta em operação após a aprovação.
 - [ ] Construir o painel em Power BI para acompanhar o atingimento das metas.
+- [ ] Analisar os dados em linguagem R e construir o painel interativo em Shiny.
 - [ ] Automatizar lembretes e prazos com Power Automate.
 - [ ] Medir ganhos: número de áreas enviando dados padronizados e tempo economizado na elaboração de relatórios.
 
@@ -102,7 +107,7 @@ O principal resultado até agora é a base: as áreas responsáveis aprovaram um
 - **Engenharia de coleta:** desenho de instrumentos estruturados antes da análise.
 - **Gestão de stakeholders:** co-criação com as áreas e articulação com a alta gestão.
 - **Visão de negócio:** dados conectados diretamente às metas da organização, com método aplicável a qualquer área.
-- **Ferramentas:** Microsoft Lists, Excel, SharePoint, Power Automate e Power BI.
+- **Ferramentas:** Microsoft Lists, Excel, SharePoint, Power Automate, Power BI e linguagem R com Shiny.
 
 ---
 
