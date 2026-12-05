@@ -1,0 +1,62 @@
+# Roadmap: área de sustentabilidade orientada a dados
+
+Roteiro de transformação organizado em três camadas: **conhecimento**, **dados** e **visualização**. A governança de dados vem antes de qualquer painel.
+
+> **Atualizado em:** 05/12/2026
+> Legenda: ✅ concluído · 🔄 em andamento · ⏳ planejado
+
+## Visão geral
+
+| Fase | Camada | Entrega principal | Status |
+|---|---|---|---|
+| 1. Diagnóstico | Conhecimento | Mapa de dados exigidos pelas metas e suas origens | ✅ |
+| 2. Centralização | Dados | Repositório único no SharePoint, organizado por tema | 🔄 |
+| 3. Co-criação | Dados | Tabela de captura validada com as áreas | ✅ (primeiras áreas) |
+| 4. Formalização | Dados | Patrocínio da alta gestão e preenchimento obrigatório | 🔄 aguardando aprovação |
+| 5. Operação da coleta | Dados | Áreas alimentando a tabela nos prazos | ⏳ |
+| 6. Painel | Visualização | Painel em Power BI com atingimento das metas | ⏳ |
+| 7. Automação | Visualização | Lembretes e fluxos em Power Automate | ⏳ |
+| 8. Escala e medição | Todas | Ciclo replicado em toda a organização, ganhos medidos | 🔄 |
+
+## Camada 1: Conhecimento
+
+Entender o que precisa ser medido e por quê.
+
+- [x] Levantar as metas exigidas pelo órgão regulador e seus critérios de pontuação.
+- [x] Mapear quais dados cada meta exige.
+- [x] Identificar onde cada dado nasce e quem o produz.
+- [ ] Documentar as metas e indicadores neste repositório (sem dados sensíveis).
+
+## Camada 2: Dados
+
+Criar a base: coleta, armazenamento e governança.
+
+**Governança**
+- [ ] Matriz de responsabilidades (quem produz, quem valida, quem consome cada dado).
+- [ ] Dicionário de dados preenchido para cada tabela de captura ([modelo](dicionario-de-dados.md)).
+- [ ] Formalização pela alta gestão, tornando o preenchimento obrigatório.
+
+**Coleta e armazenamento**
+- [ ] Concluir a migração da unidade de rede para o SharePoint.
+- [x] Tabela de captura co-criada com diversidade e inclusão, comunicação e RH.
+- [x] Controle de prazos e entregas em Microsoft Lists.
+- [ ] Validação na entrada (tipos, listas de valores, obrigatoriedade).
+- [ ] Repetir o ciclo diagnóstico → co-criação → formalização nas demais áreas.
+
+## Camada 3: Visualização
+
+Transformar os dados em acompanhamento de metas.
+
+- [ ] Painel em Power BI lendo direto das tabelas de captura.
+- [ ] Indicador de atingimento por meta e por área.
+- [ ] Lembretes automáticos de prazo via Power Automate.
+- [ ] Medir ganhos: número de áreas enviando dados padronizados e horas economizadas na elaboração de relatórios.
+
+## Indicadores de sucesso do roadmap
+
+| Indicador | Como medir | Linha de base | Meta |
+|---|---|---|---|
+| Áreas com coleta padronizada | Nº de áreas enviando pela tabela de captura | 0 | Todas as áreas que produzem dados das metas |
+| Entregas no prazo | % de envios dentro do prazo no Lists | a definir | a definir |
+| Tempo de elaboração de relatórios | Horas por ciclo de reporte | a medir | redução a definir |
+| Metas com indicador no painel | Nº de metas acompanhadas no Power BI | 0 | 100% |

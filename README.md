@@ -1,0 +1,117 @@
+# Data on Trial
+
+Portfólio de projetos de dados: governança, estruturação de coleta, análise e visualização.
+
+---
+
+## Case: Estruturação de Dados de Sustentabilidade
+
+> **Status:** em andamento · **Atualizado em:** 05/12/2026
+> Case anonimizado conforme princípios éticos e a LGPD.
+
+### Resumo
+
+Ao assumir a chefia da área de sustentabilidade de uma organização de grande porte, recebi o desafio de transformá-la numa área orientada a dados. O ponto de partida era anterior à análise: os dados estavam fragmentados e, em muitos casos, nem existia um instrumento de coleta. Comecei do zero, estruturando a coleta junto com as áreas que produzem os dados, para alimentar um painel de acompanhamento de metas.
+
+### Situação
+
+A organização precisava comprovar o cumprimento de metas de sustentabilidade definidas por um órgão regulador. Os dados para isso estavam espalhados entre diversas áreas, em planilhas soltas e pastas de rede, sem padrão e sem responsáveis definidos.
+
+Esse cenário tem nome: **silos de dados**. A raiz do problema é a falta de **governança de dados**:
+
+- não havia fonte única da verdade;
+- não havia padrão de coleta nem dicionário de dados;
+- não havia responsáveis formais por cada informação;
+- em vários casos, não existia sequer um instrumento de coleta.
+
+Com isso, medir o atingimento das metas exigia esforço manual e gerava baixa confiabilidade.
+
+### Tarefa
+
+Transformar a área de sustentabilidade numa unidade estratégica e orientada a dados, capaz de mostrar, com indicadores confiáveis, se a instituição está atingindo as metas exigidas. Antes de qualquer painel, era preciso resolver a base: criar a estrutura de coleta.
+
+### Ação
+
+Comecei do zero, um passo antes da captura: desenhar como os dados seriam coletados.
+
+Esse trabalho segue um roteiro de transformação que elaborei logo ao assumir a área, organizado em três camadas: **conhecimento, dados e visualização** (veja o [roadmap](docs/roadmap.md)). O roteiro já previa a governança de dados antes de qualquer painel, com matriz de responsabilidades e cobrança formal pela alta gestão. É exatamente a etapa em execução agora: o plano está saindo do papel conforme o desenhado.
+
+1. **Diagnóstico:** mapeei quais dados as metas exigem e onde cada um nasce dentro da organização.
+2. **Centralização:** migrei os arquivos da área, antes guardados numa unidade de rede, para um site no SharePoint organizado por tema. Antes, o acesso dependia de pedidos de permissão à área de TI e só funcionava dentro da rede interna. Agora a própria área gerencia quem acessa o quê, e consigo consultar e encaminhar documentos de qualquer lugar, com a conta Microsoft, para responder com rapidez às demandas da diretoria e de outras autoridades, sem nenhuma infraestrutura extra.
+3. **Co-criação com as áreas:** reuni representantes do comitê de diversidade e inclusão, da comunicação e de recursos humanos, com apoio de um analista de estatística na modelagem, e montei com eles, em tempo real, a tabela de captura. A estrutura foi ajustada à necessidade de quem preenche e alinhada aos critérios de pontuação do órgão regulador.
+4. **Formalização:** encaminhei o modelo aprovado pelas áreas à alta gestão em busca de patrocínio executivo. A formalização torna o preenchimento obrigatório para as áreas e institucionaliza o processo de coleta, porque governança de dados não se sustenta só com boa vontade.
+
+A co-criação foi decisiva: quem participa do desenho da coleta tende a aderir a ela, o que reduz retrabalho e aumenta a qualidade do dado na origem.
+
+Após validar o modelo com as primeiras áreas, estou escalando a estrutura de coleta para toda a organização, repetindo o mesmo ciclo de diagnóstico, co-criação e formalização em cada nova área.
+
+### Abordagem técnica
+
+O fluxo de dados foi desenhado em quatro camadas, usando ferramentas já disponíveis no ambiente Microsoft 365, sem custo adicional:
+
+```
+Coleta  ──►  Armazenamento  ──►  Controle  ──►  Visualização
+(Lists/Excel)   (SharePoint)     (Lists/Power Automate)   (Power BI)
+```
+
+1. **Coleta:** formulários estruturados em Microsoft Lists e planilhas Excel padronizadas, com campos definidos e validação na entrada.
+2. **Armazenamento:** repositório central no SharePoint, como fonte única da verdade.
+3. **Controle:** Lists para acompanhamento de prazos e entregas, com previsão de automação via Power Automate.
+4. **Visualização:** painel em Power BI lendo diretamente as tabelas de captura e mostrando o atingimento de cada meta.
+
+| Ferramenta | Papel no fluxo |
+|---|---|
+| Microsoft Lists | Coleta padronizada e controle de prazos |
+| Excel | Tabelas de captura com estrutura fixa |
+| SharePoint | Repositório central dos dados |
+| Power Automate | Automação de lembretes e fluxos (próxima etapa) |
+| Power BI | Painel de acompanhamento de metas |
+
+A estrutura dos campos coletados segue o [modelo de dicionário de dados](docs/dicionario-de-dados.md).
+
+### Resultados e próximos passos
+
+O principal resultado até agora é a base: as áreas responsáveis aprovaram uma estrutura de coleta única, alinhada aos critérios de pontuação, e o modelo seguiu para validação da alta gestão.
+
+**Status atual:** estrutura validada com as áreas, aguardando formalização pela alta gestão. A tabela ainda não começou a ser alimentada; o preenchimento passa a valer após a determinação formal.
+
+- Tabela de captura co-criada com as áreas que produzem os dados.
+- Início da centralização dos arquivos num repositório único.
+- Controle de prazos estruturado em Lists.
+
+**Próximos passos:**
+
+- [ ] Colocar a coleta em operação após a aprovação.
+- [ ] Construir o painel em Power BI para acompanhar o atingimento das metas.
+- [ ] Automatizar lembretes e prazos com Power Automate.
+- [ ] Medir ganhos: número de áreas enviando dados padronizados e tempo economizado na elaboração de relatórios.
+
+### Competências demonstradas
+
+- **Governança de dados:** definição de padrões, responsáveis e fonte única da verdade.
+- **Engenharia de coleta:** desenho de instrumentos estruturados antes da análise.
+- **Gestão de stakeholders:** co-criação com as áreas e articulação com a alta gestão.
+- **Visão de negócio:** dados conectados diretamente às metas institucionais.
+- **Ferramentas:** Microsoft Lists, Excel, SharePoint, Power Automate e Power BI.
+
+---
+
+## Estrutura do repositório
+
+```
+data-on-trial/
+├── README.md                     # Este case e a visão geral do portfólio
+├── docs/
+│   ├── roadmap.md                # Roteiro de transformação em três camadas
+│   └── dicionario-de-dados.md    # Modelo de dicionário de dados
+├── data/
+│   ├── raw/                      # Dados brutos (não versionados)
+│   └── processed/                # Dados tratados (não versionados)
+└── scripts/                      # Scripts de coleta, tratamento e análise
+```
+
+Nenhum dado real da organização é publicado neste repositório.
+
+## Autoria
+
+Damaris Santana · _adicione aqui seus links (LinkedIn, GitHub)._
