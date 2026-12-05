@@ -1,6 +1,6 @@
 # Data on Trial
 
-Portfólio de projetos de dados: governança, estruturação de coleta, análise e visualização.
+Portfólio de projetos de dados sobre como transformar áreas operacionais em áreas estratégicas, orientadas a dados: governança, estruturação de coleta, análise e visualização.
 
 ---
 
@@ -37,6 +37,8 @@ Transformar uma área operacional numa unidade estratégica e orientada a dados,
 Comecei do zero, um passo antes da captura: desenhar como os dados seriam coletados.
 
 Esse trabalho segue um roteiro de transformação que elaborei logo ao assumir a área, organizado em três camadas: **conhecimento, dados e visualização** (veja o [roadmap](docs/roadmap.md)). O roteiro já previa a governança de dados antes de qualquer painel, com matriz de responsabilidades e cobrança formal pela alta gestão. É exatamente a etapa em execução agora: o plano está saindo do papel conforme o desenhado.
+
+O roadmap está em desenvolvimento contínuo e também funciona como fonte de gestão do conhecimento da área. Junto com o FAQ, a gestão do conhecimento é um dos pilares da transformação orientada a dados.
 
 1. **Diagnóstico:** mapeei quais dados as metas exigem e onde cada um nasce dentro da organização.
 2. **Centralização:** migrei os arquivos da área, antes guardados numa unidade de rede, para um site no SharePoint organizado por tema. Antes, o acesso dependia de pedidos de permissão à área de TI e só funcionava dentro da rede interna. Agora a própria área gerencia quem acessa o quê, e consigo consultar e encaminhar documentos de qualquer lugar, com a conta Microsoft, para responder com rapidez às demandas da diretoria e de outras autoridades, sem nenhuma infraestrutura extra.
@@ -100,7 +102,7 @@ O principal resultado até agora é a base: as áreas responsáveis aprovaram um
 
 ## Dados
 
-Os dados deste repositório são **fictícios**. O arquivo [`data/registro_acoes_ficticio.csv`](data/registro_acoes_ficticio.csv) tem 150 registros gerados pelo script [`scripts/gerar_dados_ficticios.py`](scripts/gerar_dados_ficticios.py), que segue a mesma estrutura da tabela real de coleta, descrita no [dicionário de dados](docs/dicionario-de-dados.md#tabela-de-registro-de-ações). O script usa uma semente fixa, então gera sempre o mesmo resultado:
+Os dados deste repositório são **fictícios**. O arquivo [`data/registro_acoes_ficticio.csv`](data/registro_acoes_ficticio.csv) tem 150 registros gerados pelo script [`scripts/gerar_dados_ficticios.py`](scripts/gerar_dados_ficticios.py), que segue a mesma estrutura da tabela real de coleta usada na aplicação prática do método (a área de sustentabilidade), descrita no [dicionário de dados](docs/dicionario-de-dados.md#tabela-de-registro-de-ações). O script usa uma semente fixa, então gera sempre o mesmo resultado:
 
 ```
 python scripts/gerar_dados_ficticios.py

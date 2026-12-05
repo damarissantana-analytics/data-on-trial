@@ -1,6 +1,10 @@
-# Roadmap: área de sustentabilidade orientada a dados
+# Roadmap: de área operacional a área estratégica orientada a dados
 
 Roteiro de transformação organizado em três camadas: **conhecimento**, **dados** e **visualização**. A governança de dados vem antes de qualquer painel.
+
+As fases não dependem do tema e servem para qualquer área que precise transformar dados dispersos em decisão, como finanças, RH, operações ou compliance. Os status abaixo se referem à primeira aplicação prática do roteiro, numa área de sustentabilidade.
+
+Este roadmap está em **desenvolvimento contínuo**: é revisado a cada etapa concluída e a cada nova área incorporada. Ele também funciona como fonte de **gestão do conhecimento** da área, registrando decisões, etapas e responsáveis. Junto com o FAQ, a gestão do conhecimento é um dos pilares da transformação orientada a dados.
 
 > **Atualizado em:** 05/12/2026
 > Legenda: ✅ concluído · 🔄 em andamento · ⏳ planejado
@@ -22,7 +26,7 @@ Roteiro de transformação organizado em três camadas: **conhecimento**, **dado
 
 Entender o que precisa ser medido e por quê.
 
-- [x] Levantar as metas exigidas pelo órgão regulador e seus critérios de pontuação.
+- [x] Levantar as metas que a área precisa comprovar (na aplicação prática, as do órgão regulador) e seus critérios de pontuação.
 - [x] Mapear quais dados cada meta exige.
 - [x] Identificar onde cada dado nasce e quem o produz.
 - [ ] Documentar as metas e indicadores neste repositório (sem dados sensíveis).
@@ -38,7 +42,7 @@ Criar a base: coleta, armazenamento e governança.
 
 **Coleta e armazenamento**
 - [ ] Concluir a migração da unidade de rede para o SharePoint.
-- [x] Tabela de captura co-criada com diversidade e inclusão, comunicação e RH.
+- [x] Tabela de captura co-criada com as áreas que produzem os dados (na aplicação prática: diversidade e inclusão, comunicação e RH).
 - [x] Controle de prazos e entregas em Microsoft Lists.
 - [ ] Validação na entrada (tipos, listas de valores, obrigatoriedade).
 - [ ] Repetir o ciclo diagnóstico → co-criação → formalização nas demais áreas.

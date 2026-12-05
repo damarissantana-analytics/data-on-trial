@@ -1,12 +1,12 @@
 # Modelo de dicionário de dados
 
-Use este modelo para documentar cada tabela de captura. Copie o arquivo, renomeie (por exemplo, `dicionario-<tabela>.md`) e preencha. Os exemplos abaixo são fictícios.
+Use este modelo para documentar cada tabela de captura, de qualquer área. Copie o arquivo, renomeie (por exemplo, `dicionario-<tabela>.md`) e preencha. Os exemplos abaixo são fictícios. No fim do arquivo, a [Tabela de registro de ações](#tabela-de-registro-de-ações) mostra o modelo preenchido para a aplicação prática do método, numa área de sustentabilidade.
 
 ## 1. Identificação da tabela
 
 | Item | Descrição |
 |---|---|
-| **Nome da tabela** | ex.: `captura_indicadores_sustentabilidade` |
+| **Nome da tabela** | ex.: `captura_indicadores_metas` |
 | **Descrição** | O que a tabela registra e para qual finalidade |
 | **Meta(s) relacionada(s)** | Meta(s) do órgão regulador que a tabela alimenta |
 | **Ferramenta de coleta** | Microsoft Lists / Excel |
@@ -71,7 +71,7 @@ Use este modelo para documentar cada tabela de captura. Copie o arquivo, renomei
 
 # Tabela de registro de ações
 
-Registra as ações (eventos, palestras, cursos e campanhas) promovidas pelas áreas e colegiados e alimenta os indicadores de diversidade e de sustentabilidade. Os dados publicados neste repositório são fictícios e foram gerados por [`scripts/gerar_dados_ficticios.py`](../scripts/gerar_dados_ficticios.py), no arquivo [`data/registro_acoes_ficticio.csv`](../data/registro_acoes_ficticio.csv).
+Exemplo preenchido do modelo acima, na aplicação prática do método (uma área de sustentabilidade). Registra as ações (eventos, palestras, cursos e campanhas) promovidas pelas áreas e colegiados e alimenta os indicadores de diversidade e de sustentabilidade exigidos pelas metas. Os dados publicados neste repositório são fictícios e foram gerados por [`scripts/gerar_dados_ficticios.py`](../scripts/gerar_dados_ficticios.py), no arquivo [`data/registro_acoes_ficticio.csv`](../data/registro_acoes_ficticio.csv).
 
 ## Identificação
 
@@ -80,7 +80,7 @@ Registra as ações (eventos, palestras, cursos e campanhas) promovidas pelas á
 | **Nome da tabela** | `registro_acoes` |
 | **Descrição** | Uma linha por ação realizada ou planejada, com o palestrante responsável |
 | **Ferramenta de coleta** | Microsoft Lists |
-| **Local de armazenamento** | Site da área de sustentabilidade no SharePoint |
+| **Local de armazenamento** | Site da área responsável pelas metas no SharePoint |
 | **Área responsável (dono do dado)** | Colegiado que promove a ação |
 | **Periodicidade** | Contínua (registro a cada ação) |
 | **Consumidores** | Painel de metas em Power BI |

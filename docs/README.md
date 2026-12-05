@@ -1,4 +1,4 @@
 # Documentação
 
-- [roadmap.md](roadmap.md): roteiro de transformação da área em três camadas (conhecimento, dados e visualização).
-- [dicionario-de-dados.md](dicionario-de-dados.md): modelo para documentar cada tabela de captura.
+- [roadmap.md](roadmap.md): roteiro em três camadas (conhecimento, dados e visualização) para transformar uma área operacional em estratégica, orientada a dados.
+- [dicionario-de-dados.md](dicionario-de-dados.md): modelo genérico para documentar qualquer tabela de captura e, como exemplo preenchido, a Tabela de registro de ações da aplicação prática (sustentabilidade).
