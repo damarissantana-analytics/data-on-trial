@@ -4,18 +4,20 @@ Portfólio de projetos de dados: governança, estruturação de coleta, análise
 
 ---
 
-## Case: Estruturação de Dados de Sustentabilidade
+## Case: De Área Operacional a Área Estratégica Orientada a Dados
 
 > **Status:** em andamento · **Atualizado em:** 05/12/2026
 > Case anonimizado conforme princípios éticos e a LGPD.
 
 ### Resumo
 
-Ao assumir a chefia da área de sustentabilidade de uma organização de grande porte, recebi o desafio de transformá-la numa área orientada a dados. O ponto de partida era anterior à análise: os dados estavam fragmentados e, em muitos casos, nem existia um instrumento de coleta. Comecei do zero, estruturando a coleta junto com as áreas que produzem os dados, para alimentar um painel de acompanhamento de metas.
+Ao assumir a chefia de uma área numa organização de grande porte, recebi o desafio de transformá-la de operacional em estratégica, orientada a dados. O ponto de partida era anterior à análise: os dados estavam fragmentados e, em muitos casos, nem existia um instrumento de coleta. Comecei do zero, pela governança, estruturando a coleta junto com as áreas que produzem os dados, para alimentar um painel de acompanhamento de metas.
+
+**Aplicação real e método replicável:** o caso acontece numa área de sustentabilidade, que serve de prova prática. O método, porém, não depende do tema: diagnóstico, centralização, co-criação da coleta, patrocínio executivo e painel valem para qualquer área que precise transformar dados dispersos em decisão, seja finanças, RH, operações ou compliance.
 
 ### Situação
 
-A organização precisava comprovar o cumprimento de metas de sustentabilidade definidas por um órgão regulador. Os dados para isso estavam espalhados entre diversas áreas, em planilhas soltas e pastas de rede, sem padrão e sem responsáveis definidos.
+A organização precisava comprovar o cumprimento de metas (neste caso, de sustentabilidade) definidas por um órgão regulador. Os dados para isso estavam espalhados entre diversas áreas, em planilhas soltas e pastas de rede, sem padrão e sem responsáveis definidos.
 
 Esse cenário tem nome: **silos de dados**. A raiz do problema é a falta de **governança de dados**:
 
@@ -28,7 +30,7 @@ Com isso, medir o atingimento das metas exigia esforço manual e gerava baixa co
 
 ### Tarefa
 
-Transformar a área de sustentabilidade numa unidade estratégica e orientada a dados, capaz de mostrar, com indicadores confiáveis, se a instituição está atingindo as metas exigidas. Antes de qualquer painel, era preciso resolver a base: criar a estrutura de coleta.
+Transformar uma área operacional numa unidade estratégica e orientada a dados, capaz de mostrar, com indicadores confiáveis, se a organização está atingindo as metas exigidas. Antes de qualquer painel, era preciso resolver a base: criar a estrutura de coleta.
 
 ### Ação
 
@@ -91,7 +93,7 @@ O principal resultado até agora é a base: as áreas responsáveis aprovaram um
 - **Governança de dados:** definição de padrões, responsáveis e fonte única da verdade.
 - **Engenharia de coleta:** desenho de instrumentos estruturados antes da análise.
 - **Gestão de stakeholders:** co-criação com as áreas e articulação com a alta gestão.
-- **Visão de negócio:** dados conectados diretamente às metas institucionais.
+- **Visão de negócio:** dados conectados diretamente às metas da organização, com método aplicável a qualquer área.
 - **Ferramentas:** Microsoft Lists, Excel, SharePoint, Power Automate e Power BI.
 
 ---
@@ -110,7 +112,7 @@ Cuidados de LGPD: os nomes de palestrantes são inventados, cada pessoa é ident
 
 ```
 data-on-trial/
-├── README.md                     # Este case e a visão geral do portfólio
+├── README.md                     # O case e a visão geral do portfólio
 ├── docs/
 │   ├── roadmap.md                # Roteiro de transformação em três camadas
 │   └── dicionario-de-dados.md    # Modelo de dicionário de dados
