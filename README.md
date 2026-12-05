@@ -1,6 +1,12 @@
 # Data on Trial
 
-Portfólio de projetos de dados sobre como transformar áreas operacionais em áreas estratégicas, orientadas a dados: governança, estruturação de coleta, análise e visualização.
+### Dados à prova antes de orientar decisões
+
+Venho do mundo jurídico, onde nada se sustenta sem prova, e levo essa lógica para os dados. Antes de orientar uma decisão, o dado precisa ser testado, governado e confiável.
+
+Portfólio de transformação de áreas orientada a dados: governança e qualidade de dados, proteção de dados (LGPD), estruturação de coleta, gestão do conhecimento, gestão de mudança, indicadores estratégicos, análise e visualização.
+
+Ferramentas: Excel, Microsoft Lists, SharePoint, Power Automate, Power BI, R com Shiny e Git.
 
 ---
 
@@ -102,10 +108,10 @@ O principal resultado até agora é a base: as áreas responsáveis aprovaram um
 
 ## Dados
 
-Os dados deste repositório são **fictícios**. O arquivo [`data/registro_acoes_ficticio.csv`](data/registro_acoes_ficticio.csv) tem 150 registros gerados pelo script [`scripts/gerar_dados_ficticios.py`](scripts/gerar_dados_ficticios.py), que segue a mesma estrutura da tabela real de coleta usada na aplicação prática do método (a área de sustentabilidade), descrita no [dicionário de dados](docs/dicionario-de-dados.md#tabela-de-registro-de-ações). O script usa uma semente fixa, então gera sempre o mesmo resultado:
+Os dados deste repositório são **fictícios**. O arquivo [`data/registro_acoes_ficticio.csv`](data/registro_acoes_ficticio.csv) tem 150 registros gerados pelo script [`scripts/gerar_dados_ficticios.R`](scripts/gerar_dados_ficticios.R), que segue a mesma estrutura da tabela real de coleta usada na aplicação prática do método (a área de sustentabilidade), descrita no [dicionário de dados](docs/dicionario-de-dados.md#tabela-de-registro-de-ações). O script usa uma semente fixa, então gera sempre o mesmo resultado:
 
 ```
-python scripts/gerar_dados_ficticios.py
+Rscript scripts/gerar_dados_ficticios.R
 ```
 
 Cuidados de LGPD: os nomes de palestrantes são inventados, cada pessoa é identificada por um código mascarado (`PAL-0001`) e não há CPF nem outros documentos. Sexo e raça são tratados como dados pessoais sensíveis, usados apenas para indicadores de diversidade. Unidades, colegiados e links (`https://exemplo.com/...`) são genéricos e não identificam nenhuma instituição real.
@@ -123,7 +129,7 @@ data-on-trial/
 │   ├── raw/                      # Dados brutos (não versionados)
 │   └── processed/                # Dados tratados (não versionados)
 └── scripts/
-    └── gerar_dados_ficticios.py  # Gera o CSV fictício
+    └── gerar_dados_ficticios.R   # Gera o CSV fictício (R)
 ```
 
 Nenhum dado real da organização é publicado neste repositório.

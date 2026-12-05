@@ -71,7 +71,7 @@ Use este modelo para documentar cada tabela de captura, de qualquer área. Copie
 
 # Tabela de registro de ações
 
-Exemplo preenchido do modelo acima, na aplicação prática do método (uma área de sustentabilidade). Registra as ações (eventos, palestras, cursos e campanhas) promovidas pelas áreas e colegiados e alimenta os indicadores de diversidade e de sustentabilidade exigidos pelas metas. Os dados publicados neste repositório são fictícios e foram gerados por [`scripts/gerar_dados_ficticios.py`](../scripts/gerar_dados_ficticios.py), no arquivo [`data/registro_acoes_ficticio.csv`](../data/registro_acoes_ficticio.csv).
+Exemplo preenchido do modelo acima, na aplicação prática do método (uma área de sustentabilidade). Registra as ações (eventos, palestras, cursos e campanhas) promovidas pelas áreas e colegiados e alimenta os indicadores de diversidade e de sustentabilidade exigidos pelas metas. Os dados publicados neste repositório são fictícios e foram gerados por [`scripts/gerar_dados_ficticios.R`](../scripts/gerar_dados_ficticios.R), no arquivo [`data/registro_acoes_ficticio.csv`](../data/registro_acoes_ficticio.csv).
 
 ## Identificação
 

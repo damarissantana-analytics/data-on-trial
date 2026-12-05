@@ -1,6 +1,6 @@
 # Dados
 
-- `registro_acoes_ficticio.csv`: dados fictícios da Tabela de registro de ações, gerados por `scripts/gerar_dados_ficticios.py`. Este arquivo é versionado.
+- `registro_acoes_ficticio.csv`: dados fictícios da Tabela de registro de ações, gerados por `scripts/gerar_dados_ficticios.R`. Este arquivo é versionado.
 - `raw/`: dados originais, sem alterações (não versionados).
 - `processed/`: dados limpos e transformados pelos scripts (não versionados).
 

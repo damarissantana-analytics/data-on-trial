@@ -11,6 +11,11 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
 # Ambiente
 .env
 .DS_Store
