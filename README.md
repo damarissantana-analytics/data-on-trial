@@ -11,7 +11,7 @@ Portfólio de projetos de dados sobre como transformar áreas operacionais em á
 
 ### Resumo
 
-Ao assumir a chefia de uma área numa organização de grande porte, recebi o desafio de transformá-la de operacional em estratégica, orientada a dados. O ponto de partida era anterior à análise: os dados estavam fragmentados e, em muitos casos, nem existia um instrumento de coleta. Comecei do zero, pela governança, estruturando a coleta junto com as áreas que produzem os dados, para alimentar um painel de acompanhamento de metas.
+Ao assumir a chefia de uma área até então operacional, numa organização de pequeno porte e com equipe enxuta, passei a atuar como gestora e executora única de um escopo amplo de demandas. Meu desafio é transformá-la numa área estratégica orientada a dados, usando governança de dados, gestão do conhecimento e automação para ganhar eficiência e eficácia sem aumentar a equipe. O ponto de partida era anterior à análise: os dados estavam fragmentados e, em muitos casos, nem existia um instrumento de coleta. Comecei do zero, pela governança, estruturando a coleta junto com as áreas que produzem os dados, para alimentar um painel de acompanhamento de metas.
 
 **Aplicação real e método replicável:** o caso acontece numa área de sustentabilidade, que serve de prova prática. O método, porém, não depende do tema: diagnóstico, centralização, co-criação da coleta, patrocínio executivo e painel valem para qualquer área que precise transformar dados dispersos em decisão, seja finanças, RH, operações ou compliance.
 
