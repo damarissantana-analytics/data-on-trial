@@ -15,6 +15,9 @@ Ferramentas: Excel, Microsoft Lists, SharePoint, Power Automate, Power BI, R com
 ## Case: De Área Operacional a Área Estratégica Orientada a Dados
 
 > **Status:** em andamento · **Atualizado em:** 06/12/2026
+>
+> **Nota de transparência:** este case se baseia na minha experiência profissional real, conduzida no setor público. Os dados publicados são fictícios ou anonimizados, nenhuma pessoa ou informação interna é identificada, e o conteúdo não representa posição oficial da organização. As normas citadas são públicas.
+>
 > Case anonimizado conforme princípios éticos e a LGPD.
 
 ### Resumo
