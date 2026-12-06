@@ -28,7 +28,7 @@ Ao assumir a chefia de uma área com perfil operacional, numa organização de p
 
 ### Situação
 
-A organização precisava comprovar o cumprimento de metas (neste caso, de sustentabilidade) definidas por um órgão regulador. Os dados para isso estavam distribuídos entre diversas áreas, em planilhas e pastas de rede, ainda sem um padrão comum e sem responsáveis formalizados.
+A organização precisava comprovar o cumprimento de metas (neste caso, de sustentabilidade) definidas por um órgão regulador. As normas públicas de referência estão no [glossário](docs/glossario-base-de-conhecimento.md). Os dados para isso estavam distribuídos entre diversas áreas, em planilhas e pastas de rede, ainda sem um padrão comum e sem responsáveis formalizados.
 
 Esse cenário tem nome: **silos de dados**. E aponta para a principal oportunidade de melhoria: estruturar a **governança de dados**, o que significa:
 

@@ -101,7 +101,7 @@ Exemplo preenchido do modelo acima, na aplicação prática do método (uma áre
 | `unidade` | Escolha | Unidade onde a ação ocorre ou que a organiza | Unidade A a Unidade F (nomes genéricos) | Sim |
 | `nome_palestrante` | Texto | Nome de quem conduz a ação. **Dado pessoal.** Nos dados do repositório, nomes totalmente fictícios | — | Sim |
 | `sexo` | Escolha | Sexo declarado pela pessoa palestrante. **Dado pessoal sensível (LGPD), coletado com a finalidade de compor indicadores de diversidade** | Feminino; Masculino; Prefere não informar | Sim |
-| `raca` | Escolha | Cor ou raça autodeclarada (categorias do IBGE). **Dado pessoal sensível (LGPD), coletado com a finalidade de compor indicadores de diversidade** | Branca; Preta; Parda; Amarela; Indígena; Prefere não informar | Sim |
+| `raca` | Escolha | Cor ou raça autodeclarada (categorias do IBGE). **Dado pessoal sensível (LGPD), coletado com a finalidade de compor indicadores de diversidade**. Base normativa: Portaria CNJ nº 238/2026, que regulamenta o Indicador de Desempenho na Promoção da Equidade Racial (IPER). | Branca; Preta; Parda; Amarela; Indígena; Prefere não informar | Sim |
 | `id_palestrante` | Texto | Código mascarado da pessoa palestrante, usado no lugar de documentos pessoais. Nunca usar CPF | `PAL-` + 4 dígitos (ex.: PAL-0001) | Sim |
 | `colaborador_interno` | Escolha | Indica se a pessoa palestrante é colaboradora da organização | Sim; Não | Sim |
 | `link_acesso` | Link | Endereço da transmissão ou sala virtual | URL; no repositório, somente `https://exemplo.com/...` | Sim, se `formato` for On-line ou Híbrido; vazio se Presencial |
@@ -122,6 +122,7 @@ Exemplo preenchido do modelo acima, na aplicação prática do método (uma áre
 ## Cuidados de LGPD
 
 - `sexo` e `raca` são dados pessoais sensíveis (art. 5º, II, da LGPD). São coletados apenas para compor indicadores de diversidade, com autodeclaração e a opção "Prefere não informar".
+- A finalidade da coleta de `raca` decorre da Portaria CNJ nº 238/2026 (IPER), norma pública de equidade racial. A de `sexo` é compor indicadores de diversidade e equidade de gênero. Ver o [glossário](glossario-base-de-conhecimento.md).
 - Os indicadores são divulgados de forma agregada, sem identificar pessoas.
 - `id_palestrante` é um código interno mascarado; documentos pessoais (como CPF) não são coletados nesta tabela.
 - O acesso à tabela com dados reais fica restrito às pessoas responsáveis pela coleta e pela validação.

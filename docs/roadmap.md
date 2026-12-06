@@ -29,7 +29,7 @@ O Lean entra antes dos dashboards: primeiro organiza e padroniza o processo de t
 
 Entender o que precisa ser medido e por quê.
 
-- [x] Levantar as metas que a área precisa comprovar (na aplicação prática, as do órgão regulador) e seus critérios de pontuação.
+- [x] Levantar as metas que a área precisa comprovar (na aplicação prática, as do órgão regulador) e seus critérios de pontuação (normas no [glossário](glossario-base-de-conhecimento.md)).
 - [x] Mapear quais dados cada meta exige.
 - [x] Identificar onde cada dado nasce e quem o produz.
 - [x] Documentar as metas e indicadores neste repositório (sem dados sensíveis): [glossário e base de conhecimento](glossario-base-de-conhecimento.md).
