@@ -134,7 +134,8 @@ data-on-trial/
 ├── README.md                     # O case e a visão geral do portfólio
 ├── docs/
 │   ├── roadmap.md                # Roteiro de transformação em três camadas
-│   └── dicionario-de-dados.md    # Modelo de dicionário de dados
+│   ├── dicionario-de-dados.md    # Modelo de dicionário de dados
+│   └── metodologia-lean.md       # Metodologia Lean aplicada ao case
 ├── data/
 │   ├── registro_acoes_ficticio.csv  # Dados fictícios da tabela de registro de ações
 │   ├── raw/                      # Dados brutos (não versionados)
