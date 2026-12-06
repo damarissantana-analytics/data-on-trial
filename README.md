@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Data on Trial: dados à prova antes de orientar decisões" width="600">
+  <img src="assets/logo.png" alt="![Data on Trial](assets/logo.png)" width="600">
 </p>
 
 ### Dados à prova antes de orientar decisões
