@@ -110,6 +110,7 @@ O principal resultado até agora é a base: as áreas responsáveis aprovaram um
 - **Gestão de stakeholders:** co-criação com as áreas e articulação com a alta gestão.
 - **Visão de negócio:** dados conectados diretamente às metas da organização, com método aplicável a qualquer área.
 - **Ferramentas:** Microsoft Lists, Excel, SharePoint, Power Automate, Power BI e linguagem R com Shiny.
+- **IA generativa** como apoio de produtividade: Microsoft Copilot (Excel, Teams e SharePoint) e Claude / Claude Code (documentação, apoio ao código em R e versionamento). Diagnóstico, escolha de métodos, modelagem dos dados, validação e anonimização são decisões da autora.
 
 ---
 
