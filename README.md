@@ -46,7 +46,7 @@ Comecei do zero, um passo antes da captura: desenhar como os dados seriam coleta
 
 Esse trabalho segue um roteiro de transformação que elaborei logo ao assumir a área, organizado em três camadas: **conhecimento, dados e visualização** (veja o [roadmap](docs/roadmap.md)). O roteiro já previa a governança de dados antes de qualquer painel, com matriz de responsabilidades e cobrança formal pela alta gestão. É exatamente a etapa em execução agora: o plano está saindo do papel conforme o desenhado.
 
-O roadmap está em desenvolvimento contínuo e também funciona como fonte de gestão do conhecimento da área. Junto com o FAQ, a gestão do conhecimento é um dos pilares da transformação orientada a dados.
+O roadmap está em desenvolvimento contínuo e também funciona como fonte de gestão do conhecimento da área. Junto com o FAQ, a gestão do conhecimento é um dos pilares da transformação orientada a dados. Os termos, as normas e as regras de registro que a equipe precisa dominar estão reunidos no [glossário e base de conhecimento](docs/glossario-base-de-conhecimento.md).
 
 1. **Diagnóstico:** mapeei quais dados as metas exigem e onde cada um nasce dentro da organização.
 2. **Centralização:** migrei os arquivos da área, antes guardados numa unidade de rede, para um site no SharePoint organizado por tema. Antes, o acesso dependia de pedidos de permissão à área de TI e só funcionava dentro da rede interna. Agora a própria área gerencia quem acessa o quê, e consigo consultar e encaminhar documentos de qualquer lugar, com a conta Microsoft, para responder com rapidez às demandas da diretoria e de outras autoridades, sem nenhuma infraestrutura extra.
