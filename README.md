@@ -137,6 +137,7 @@ data-on-trial/
 ├── docs/
 │   ├── roadmap.md                # Roteiro de transformação em três camadas
 │   ├── dicionario-de-dados.md    # Modelo de dicionário de dados
+│   ├── glossario-base-de-conhecimento.md  # Glossário, normas e regras de registro
 │   └── metodologia-lean.md       # Metodologia Lean aplicada ao case
 ├── data/
 │   ├── registro_acoes_ficticio.csv  # Dados fictícios da tabela de registro de ações
