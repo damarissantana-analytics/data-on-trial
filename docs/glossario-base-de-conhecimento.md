@@ -1,5 +1,7 @@
 # Glossário e base de conhecimento
 
+Em qualquer domínio, o glossário garante que todos registrem o mesmo dado com o mesmo critério. Aqui, o domínio é a sustentabilidade.
+
 > Parte da camada de **conhecimento** do projeto. Antes de medir, a equipe precisa falar a mesma língua: o que é uma variável, o que é um indicador e como eles viram a nota final. Todo o conteúdo abaixo vem de normas e publicações **públicas** do Conselho Nacional de Justiça (CNJ). Nenhuma informação interna é apresentada aqui.
 
 ## Por que um glossário faz parte da governança de dados
