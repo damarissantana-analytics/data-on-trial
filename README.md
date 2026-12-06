@@ -14,7 +14,7 @@ Ferramentas: Excel, Microsoft Lists, SharePoint, Power Automate, Power BI, R com
 
 ## Case: De Área Operacional a Área Estratégica Orientada a Dados
 
-> **Status:** em andamento · **Atualizado em:** 05/12/2026
+> **Status:** em andamento · **Atualizado em:** 06/12/2026
 > Case anonimizado conforme princípios éticos e a LGPD.
 
 ### Resumo
@@ -152,4 +152,4 @@ Nenhum dado real da organização é publicado neste repositório.
 
 ## Autoria
 
-Damaris Santana · _adicione aqui seus links (LinkedIn, GitHub)._
+Damaris Santana · [LinkedIn](https://www.linkedin.com/in/daalvesantana/) · [GitHub](https://github.com/damarissantana-analytics)
