@@ -86,7 +86,7 @@ O Índice de Desempenho de Sustentabilidade (IDS) usa metodologia do Departament
 | Contratações sustentáveis | Compras com critério de sustentabilidade | Licitações |
 | Emissões (Carbono Zero) | Inventário e plano de descarbonização | Unidade de sustentabilidade |
 
-A última coluna mostra o desafio da governança: **o dado nasce em muitas áreas diferentes**, e cada uma precisa de um responsável definido e de um padrão de registro.
+A última coluna mostra onde a governança faz diferença: **o dado nasce em muitas áreas diferentes**, e cada uma precisa de um responsável definido e de um padrão de registro.
 
 ## Regras de registro que costumam gerar dúvida
 

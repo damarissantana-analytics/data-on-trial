@@ -22,22 +22,22 @@ Ferramentas: Excel, Microsoft Lists, SharePoint, Power Automate, Power BI, R com
 
 ### Resumo
 
-Ao assumir a chefia de uma área até então operacional, numa organização de pequeno porte e com equipe enxuta, passei a atuar como gestora e executora única de um escopo amplo de demandas. Meu desafio é transformá-la numa área estratégica orientada a dados, usando governança de dados, gestão do conhecimento e automação para ganhar eficiência e eficácia sem aumentar a equipe. O ponto de partida era anterior à análise: os dados estavam fragmentados e, em muitos casos, nem existia um instrumento de coleta. Comecei do zero, pela governança, estruturando a coleta junto com as áreas que produzem os dados, para alimentar um painel de acompanhamento de metas.
+Ao assumir a chefia de uma área com perfil operacional, numa organização de pequeno porte e com equipe enxuta, passei a atuar como gestora e executora única de um escopo amplo de demandas. Meu desafio é transformá-la numa área estratégica orientada a dados, usando governança de dados, gestão do conhecimento e automação para ganhar eficiência e eficácia sem aumentar a equipe. O ponto de partida era anterior à análise: os dados estavam fragmentados e, em muitos casos, nem existia um instrumento de coleta. Comecei do zero, pela governança, estruturando a coleta junto com as áreas que produzem os dados, para alimentar um painel de acompanhamento de metas.
 
 **Aplicação real e método replicável:** o caso acontece numa área de sustentabilidade, que serve de prova prática. O método, porém, não depende do tema: diagnóstico, centralização, co-criação da coleta, patrocínio executivo e painel valem para qualquer área que precise transformar dados dispersos em decisão, seja finanças, RH, operações ou compliance.
 
 ### Situação
 
-A organização precisava comprovar o cumprimento de metas (neste caso, de sustentabilidade) definidas por um órgão regulador. Os dados para isso estavam espalhados entre diversas áreas, em planilhas soltas e pastas de rede, sem padrão e sem responsáveis definidos.
+A organização precisava comprovar o cumprimento de metas (neste caso, de sustentabilidade) definidas por um órgão regulador. Os dados para isso estavam distribuídos entre diversas áreas, em planilhas e pastas de rede, ainda sem um padrão comum e sem responsáveis formalizados.
 
-Esse cenário tem nome: **silos de dados**. A raiz do problema é a falta de **governança de dados**:
+Esse cenário tem nome: **silos de dados**. E aponta para a principal oportunidade de melhoria: estruturar a **governança de dados**, o que significa:
 
-- não havia fonte única da verdade;
-- não havia padrão de coleta nem dicionário de dados;
-- não havia responsáveis formais por cada informação;
-- em vários casos, não existia sequer um instrumento de coleta.
+- criar uma fonte única da verdade;
+- criar um padrão de coleta e um dicionário de dados;
+- formalizar os responsáveis por cada informação;
+- criar instrumentos de coleta onde eles ainda não existiam.
 
-Com isso, medir o atingimento das metas exigia esforço manual e gerava baixa confiabilidade.
+Nesse ponto de partida, medir o atingimento das metas dependia de consolidação manual, com muito esforço e risco de inconsistência. Estruturar a governança é o que permite chegar a indicadores confiáveis com menos esforço.
 
 ### Tarefa
 
@@ -52,7 +52,7 @@ Esse trabalho segue um roteiro de transformação que elaborei logo ao assumir a
 O roadmap está em desenvolvimento contínuo e também funciona como fonte de gestão do conhecimento da área. Junto com o FAQ, a gestão do conhecimento é um dos pilares da transformação orientada a dados. [Exemplo de glossário de negócio aplicado ao contexto do case](docs/glossario-base-de-conhecimento.md).
 
 1. **Diagnóstico:** mapeei quais dados as metas exigem e onde cada um nasce dentro da organização.
-2. **Centralização:** migrei os arquivos da área, antes guardados numa unidade de rede, para um site no SharePoint organizado por tema. Antes, o acesso dependia de pedidos de permissão à área de TI e só funcionava dentro da rede interna. Agora a própria área gerencia quem acessa o quê, e consigo consultar e encaminhar documentos de qualquer lugar, com a conta Microsoft, para responder com rapidez às demandas da diretoria e de outras autoridades, sem nenhuma infraestrutura extra.
+2. **Centralização:** migrei os arquivos da área, antes guardados numa unidade de rede, para um site no SharePoint organizado por tema. Com isso, a área passou a gerenciar os próprios acessos, desafogando a TI, e o acesso deixou de depender da rede interna: consigo consultar e encaminhar documentos de qualquer lugar, com a conta Microsoft, para responder com rapidez às demandas da diretoria e de outras autoridades, sem nenhuma infraestrutura extra.
 3. **Co-criação com as áreas:** reuni representantes do comitê de diversidade e inclusão, da comunicação e de recursos humanos, com apoio de um analista de estatística na modelagem, e montei com eles, em tempo real, a tabela de captura. A estrutura foi ajustada à necessidade de quem preenche e alinhada aos critérios de pontuação do órgão regulador.
 4. **Formalização:** encaminhei o modelo aprovado pelas áreas à alta gestão em busca de patrocínio executivo. A formalização torna o preenchimento obrigatório para as áreas e institucionaliza o processo de coleta, porque governança de dados não se sustenta só com boa vontade.
 
