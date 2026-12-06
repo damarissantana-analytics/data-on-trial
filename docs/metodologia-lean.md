@@ -1,6 +1,6 @@
 # Lean na transformação em área de dados
 
-> Status: **em andamento**. Este documento descreve a abordagem metodológica do case. Nenhum dado real da instituição é publicado aqui; os dados do repositório são fictícios.
+> Status: **em andamento**. Este documento descreve a abordagem metodológica do case. Nenhum dado real da organização é publicado aqui; os dados do repositório são fictícios.
 
 ## Por que Lean
 
