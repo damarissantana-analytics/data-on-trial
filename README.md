@@ -121,6 +121,12 @@ Rscript scripts/gerar_dados_ficticios.R
 
 Cuidados de LGPD: os nomes de palestrantes são inventados, cada pessoa é identificada por um código mascarado (`PAL-0001`) e não há CPF nem outros documentos. Sexo e raça são tratados como dados pessoais sensíveis, usados apenas para indicadores de diversidade. Unidades, colegiados e links (`https://exemplo.com/...`) são genéricos e não identificam nenhuma instituição real.
 
+## Metodologia: Lean
+
+Antes de construir indicadores, o projeto aplica princípios do **Lean** para entender o processo real, eliminar registros que não agregam valor e padronizar a coleta. Um dado confiável depende de um processo organizado. Por isso o Lean vem antes do dashboard.
+
+O detalhamento está em [`docs/metodologia-lean.md`](docs/metodologia-lean.md) e as fases do projeto estão no [`docs/roadmap.md`](docs/roadmap.md).
+
 ## Estrutura do repositório
 
 ```

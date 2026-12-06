@@ -14,13 +14,16 @@ Este roadmap está em **desenvolvimento contínuo**: é revisado a cada etapa co
 | Fase | Camada | Entrega principal | Status |
 |---|---|---|---|
 | 1. Diagnóstico | Conhecimento | Mapa de dados exigidos pelas metas e suas origens | ✅ |
-| 2. Centralização | Dados | Repositório único no SharePoint, organizado por tema | 🔄 |
-| 3. Co-criação | Dados | Tabela de captura validada com as áreas | ✅ (primeiras áreas) |
-| 4. Formalização | Dados | Patrocínio da alta gestão e preenchimento obrigatório | 🔄 aguardando aprovação |
-| 5. Operação da coleta | Dados | Áreas alimentando a tabela nos prazos | ⏳ |
-| 6. Painel | Visualização | Painel em Power BI com atingimento das metas | ⏳ |
-| 7. Automação | Visualização | Lembretes e fluxos em Power Automate | ⏳ |
-| 8. Escala e medição | Todas | Ciclo replicado em toda a organização, ganhos medidos | 🔄 |
+| 2. Lean: diagnóstico e padronização do processo | Conhecimento e dados | Fluxo de trabalho mapeado, desperdícios eliminados e registro padronizado ([metodologia Lean](metodologia-lean.md)) | 🔄 |
+| 3. Centralização | Dados | Repositório único no SharePoint, organizado por tema | 🔄 |
+| 4. Co-criação | Dados | Tabela de captura validada com as áreas | ✅ (primeiras áreas) |
+| 5. Formalização | Dados | Patrocínio da alta gestão e preenchimento obrigatório | 🔄 aguardando aprovação |
+| 6. Operação da coleta | Dados | Áreas alimentando a tabela nos prazos | ⏳ |
+| 7. Painel | Visualização | Painel em Power BI com atingimento das metas | ⏳ |
+| 8. Automação | Visualização | Lembretes e fluxos em Power Automate | ⏳ |
+| 9. Escala e medição | Todas | Ciclo replicado em toda a organização, ganhos medidos | 🔄 |
+
+O Lean entra antes dos dashboards: primeiro organiza e padroniza o processo de trabalho, para que os indicadores sejam construídos sobre dados consistentes. O detalhamento está em [metodologia-lean.md](metodologia-lean.md).
 
 ## Camada 1: Conhecimento
 
