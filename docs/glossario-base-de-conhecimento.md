@@ -18,6 +18,7 @@ No contexto da sustentabilidade no Poder Judiciário, isso tem consequência dir
 | Resolução CNJ nº 594/2024 | Cria o Programa Justiça Carbono Zero: inventário, redução e compensação de emissões, com neutralidade de carbono até 2030. |
 | Resolução CNJ nº 401/2021 | Acessibilidade e inclusão de pessoas com deficiência. Norma "irmã" da 400, ligada à dimensão social. |
 | Portaria CNJ nº 471/2025 (alterada pela 554/2026) | Regulamento do Prêmio CNJ de Qualidade. Define quanto vale, em pontos, cumprir as normas acima. |
+| Portaria CNJ nº 238/2026, de 01/06/2026 | Regulamenta o Indicador de Desempenho na Promoção da Equidade Racial (IPER) e o Prêmio Equidade Racial para o ano de 2026. Ligada à dimensão social e aos dados de cor ou raça autodeclarada coletados na tabela de registro de ações. |
 
 **PLS** é o plano de cada órgão, com metas e ações próprias, válido por 5 anos. **PLS-Jud** é o sistema do CNJ em que os dados são informados. São coisas diferentes: o plano é a estratégia, o sistema é a coleta.
 
@@ -113,6 +114,7 @@ Resumo do FAQ oficial do CNJ sobre a Política de Sustentabilidade. São exemplo
 | GEE | Gases de efeito estufa |
 | IDS | Índice de Desempenho de Sustentabilidade |
 | Indicador | Cálculo feito com variáveis |
+| IPER | Indicador de Desempenho na Promoção da Equidade Racial, do CNJ |
 | MPM | Módulo de Pessoal e Estrutura Judiciária Mensal |
 | PLS | Plano de Logística Sustentável |
 | PLS-Jud | Sistema do CNJ para envio dos dados de sustentabilidade |
@@ -121,6 +123,6 @@ Resumo do FAQ oficial do CNJ sobre a Política de Sustentabilidade. São exemplo
 ## Fontes públicas
 
 - Resoluções CNJ nº 400/2021, 401/2021 e 594/2024 (textos compilados)
-- Portarias CNJ nº 471/2025 e 554/2026
+- Portarias CNJ nº 471/2025, 554/2026 e 238/2026
 - 10º Balanço da Sustentabilidade do Poder Judiciário (CNJ, 2026)
 - FAQ do CNJ sobre a Política de Sustentabilidade do Poder Judiciário
