@@ -20,3 +20,6 @@ venv/
 .env
 .DS_Store
 Thumbs.db
+
+# Evidências internas (não publicar)
+docs/evidencias/
