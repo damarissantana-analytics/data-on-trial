@@ -28,12 +28,14 @@ A sequência completa de fases está no [roadmap](roadmap.md).
 
 ## Desperdícios que o mapeamento busca identificar
 
-Dos oito desperdícios do Lean, os mais comuns em áreas administrativas são:
+No case, o mapeamento partiu das dores reais da área, cada uma ligada a um desperdício do Lean:
 
-- **Informação duplicada:** o mesmo dado registrado em mais de um lugar.
-- **Controles paralelos:** planilhas individuais, sem padrão de campos.
-- **Espera:** demandas paradas aguardando informação de outra etapa.
-- **Retrabalho:** consolidação manual de dados para relatórios periódicos.
+- **Dados em silos:** informações espalhadas em planilhas e pastas de rede, sem padrão. *Desperdício: busca e movimentação de informação.*
+- **Falta de responsáveis pelos dados:** ninguém responde formalmente por cada informação. *Desperdício: espera.*
+- **Consolidação manual das metas:** cálculo feito à mão e pouco confiável. *Desperdício: processamento excessivo e defeitos.*
+- **Retrabalho:** informações corrigidas ou refeitas a cada ciclo. *Desperdício: defeitos.*
+- **Cobranças repetidas às áreas:** pedidos insistentes para obter os dados. *Desperdício: espera.*
+- **Reuniões que voltam aos mesmos assuntos:** sem dados consolidados, as discussões não avançam. *Desperdício: processamento excessivo.*
 
 ## Situação atual
 
