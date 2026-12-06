@@ -58,7 +58,7 @@ O Índice de Desempenho de Sustentabilidade (IDS) usa metodologia do Departament
 | Papel e gráfica por pessoa | (GPP + GCGraf) / FTT | 6,9% |
 | Água envasada por pessoa | CED / FTT | 6,9% |
 | Servidoras em chefia | servidoras chefes / total de chefes | 6,9% |
-| Desembargadoras da carreira | desembargadoras / vagas da carreira | 6,9% |
+| Mulheres na magistratura | magistradas / total de vagas da magistratura | 6,9% |
 | Pessoas por veículo | FTT / QVe | 3,9% |
 | Transporte por km² | (GMV + GCM + GC + GCV + GOT) / área | 3,9% |
 | Reciclagem por pessoa | (TMR + DEL + DIMP + DPB) / FTT | 3,9% |
@@ -82,7 +82,7 @@ O Índice de Desempenho de Sustentabilidade (IDS) usa metodologia do Departament
 | Reformas, limpeza, vigilância | Gastos com contratos e obras | Contratos / Engenharia |
 | Veículos e combustível | Frota, quilometragem, litros | Transportes |
 | Pessoas | Força de trabalho e área construída | RH e Engenharia |
-| Qualidade de vida e capacitação | Ações e participações | RH / Escola Judicial |
+| Qualidade de vida e capacitação | Ações e participações | RH / escola de formação |
 | Contratações sustentáveis | Compras com critério de sustentabilidade | Licitações |
 | Emissões (Carbono Zero) | Inventário e plano de descarbonização | Unidade de sustentabilidade |
 

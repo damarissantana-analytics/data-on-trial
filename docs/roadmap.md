@@ -6,7 +6,7 @@ As fases não dependem do tema e servem para qualquer área que precise transfor
 
 Este roadmap está em **desenvolvimento contínuo**: é revisado a cada etapa concluída e a cada nova área incorporada. Ele também funciona como fonte de **gestão do conhecimento** da área, registrando decisões, etapas e responsáveis. Junto com o FAQ, a gestão do conhecimento é um dos pilares da transformação orientada a dados.
 
-> **Atualizado em:** 05/12/2026
+> **Atualizado em:** 06/12/2026
 > Legenda: ✅ concluído · 🔄 em andamento · ⏳ planejado
 
 ## Visão geral
@@ -32,7 +32,7 @@ Entender o que precisa ser medido e por quê.
 - [x] Levantar as metas que a área precisa comprovar (na aplicação prática, as do órgão regulador) e seus critérios de pontuação.
 - [x] Mapear quais dados cada meta exige.
 - [x] Identificar onde cada dado nasce e quem o produz.
-- [ ] Documentar as metas e indicadores neste repositório (sem dados sensíveis).
+- [x] Documentar as metas e indicadores neste repositório (sem dados sensíveis): [glossário e base de conhecimento](glossario-base-de-conhecimento.md).
 
 ## Camada 2: Dados
 
@@ -40,7 +40,7 @@ Criar a base: coleta, armazenamento e governança.
 
 **Governança**
 - [ ] Matriz de responsabilidades (quem produz, quem valida, quem consome cada dado).
-- [ ] Dicionário de dados preenchido para cada tabela de captura ([modelo](dicionario-de-dados.md)).
+- [ ] Dicionário de dados preenchido para cada tabela de captura ([modelo](dicionario-de-dados.md)) (em andamento: primeira tabela documentada).
 - [ ] Formalização pela alta gestão, tornando o preenchimento obrigatório.
 
 **Coleta e armazenamento**
