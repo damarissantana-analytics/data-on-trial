@@ -23,13 +23,13 @@ O trabalho que ocupa o dia não aparece em nenhum relatório:
 - laboratórios de inovação, com briefing, execução, relatório e desdobramentos;
 - interrupções constantes que quebram o ritmo.
 
-Quando algo atrasa, a leitura é de falha individual. Sem dados, não há como mostrar que o atraso vem da capacidade, não do cuidado.
+Sem dados, é difícil saber se um atraso vem do processo, da prioridade ou da capacidade disponível.
 
-## A virada: transformar dor em dado
+## A virada: transformar percepção em dado
 
 A pergunta mudou de “por que as entregas atrasam?” para “quanto trabalho cabe na capacidade que existe?”. Uma percepção pode ser contestada. Um registro consistente sustenta a conversa.
 
-Decidi registrar, a partir do início do novo ciclo, cada demanda que passa pela minha mesa. Não para reclamar, mas para planejar. A conversa sobre limites e apoio vai acontecer com os dados na mão, depois de um ciclo completo da área.
+Decidi registrar, a partir do início do novo ciclo, cada demanda que passa pela minha mesa. O objetivo é planejar: depois de um ciclo completo, a conversa sobre prioridades e recursos vai partir dos dados.
 
 A mesma percepção que revelou o problema mostrou o que medir. Quem vive o processo sabe onde procurar.
 
@@ -56,7 +56,7 @@ Quase tudo se escolhe numa lista, para que cada registro leve cerca de 30 segund
 O Lean começa medindo onde está o desperdício. A planilha é esse primeiro passo: a fotografia do antes.
 
 1. **Medir o antes.** O registro do primeiro ciclo mostra para onde vai o tempo e quanto custa cada tipo de demanda.
-2. **Identificar os desperdícios.** Retrabalho, reuniões que voltam aos mesmos assuntos, interrupções e cobranças repetidas deixam de ser sensação e viram horas.
+2. **Identificar os desperdícios.** Retrabalho, reuniões recorrentes e interrupções passam a ser medidos em horas.
 3. **Mudar o processo.** Com o diagnóstico, entram propostas concretas, como dividir as atas ou reduzir as reuniões em que a chefia precisa estar.
 4. **Medir o depois.** O mesmo registro, com a mesma estrutura, mostra o novo retrato.
 
