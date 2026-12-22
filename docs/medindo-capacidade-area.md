@@ -2,7 +2,7 @@
 
 Dezembro de 2026 · Damaris Santana
 
-Antes de mudar um processo, é preciso saber quanto ele custa. Este capítulo do case Data on Trial conta como um dia difícil virou o ponto de partida para medir a capacidade real de uma área num órgão público.
+Antes de mudar um processo, é preciso saber quanto ele custa. Este capítulo do case Data on Trial conta como a sobrecarga virou o ponto de partida para medir a capacidade real de uma área numa organização pública.
 
 ## Quando a sobrecarga ficou visível
 
