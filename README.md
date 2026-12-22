@@ -133,6 +133,12 @@ Antes de construir indicadores, o projeto aplica princípios do **Lean** para en
 
 O detalhamento está em [`docs/metodologia-lean.md`](docs/metodologia-lean.md) e as fases do projeto estão no [`docs/roadmap.md`](docs/roadmap.md).
 
+## Medindo a capacidade da área
+
+Antes de mudar um processo, é preciso saber quanto ele custa. Este capítulo mostra como a sobrecarga de uma área conduzida por uma só pessoa virou um problema de dados, com uma planilha desenhada para registrar o tempo gasto em cada demanda. O registro começa em janeiro de 2027 e será a fotografia do antes, para comparar com o depois das melhorias.
+
+Leia o capítulo completo em [`docs/medindo-capacidade-area.md`](docs/medindo-capacidade-area.md).
+
 ## Estrutura do repositório
 
 ```
