@@ -6,7 +6,7 @@ Antes de mudar um processo, é preciso saber quanto ele custa. Este capítulo do
 
 ## Quando a sobrecarga ficou visível
 
-No fim do ano, ficou claro para mim que o volume de demandas da área tinha passado da capacidade de uma pessoa só. Prazos curtos, reuniões e entregas disputavam as mesmas horas.
+Conforme conheci a rotina da área, constatei que o volume de demandas passava da capacidade de uma pessoa só. Prazos curtos, reuniões e entregas disputavam as mesmas horas.
 
 Não era um episódio isolado. Era um padrão que eu percebia, mas ainda não conseguia mostrar. E o que não se mostra dificilmente entra na conta na hora de decidir.
 
