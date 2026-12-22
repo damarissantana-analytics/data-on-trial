@@ -4,11 +4,11 @@ Dezembro de 2026 · Damaris Santana
 
 Antes de mudar um processo, é preciso saber quanto ele custa. Este capítulo do case Data on Trial conta como um dia difícil virou o ponto de partida para medir a capacidade real de uma área num órgão público.
 
-## O dia em que a sobrecarga ficou visível
+## Quando a sobrecarga ficou visível
 
-No último dia antes do recesso de fim de ano, três coisas aconteceram em sequência. Fiquei de fora de uma reunião que definiu a agenda do ano seguinte da área que eu chefio. Uma ata atrasou e a explicação do atraso recaiu sobre mim. E, no fim do dia, eu estava sem energia nenhuma.
+No fim do ano, ficou claro para mim que o volume de demandas da área tinha passado da capacidade de uma pessoa só. Prazos curtos, reuniões e entregas disputavam as mesmas horas.
 
-O cansaço não vinha de um episódio só. Vinha de um padrão que eu sentia, mas não conseguia mostrar. E o que não se mostra, ninguém considera na hora de decidir.
+Não era um episódio isolado. Era um padrão que eu percebia, mas ainda não conseguia mostrar. E o que não se mostra dificilmente entra na conta na hora de decidir.
 
 ## O problema: uma pessoa, três áreas, tempo invisível
 
@@ -27,11 +27,11 @@ Quando algo atrasa, a leitura é de falha individual. Sem dados, não há como m
 
 ## A virada: transformar dor em dado
 
-A pergunta mudou de “por que isso está acontecendo comigo?” para “como eu provo o que está acontecendo?”. O cansaço pode ser contestado. O número, não.
+A pergunta mudou de “por que as entregas atrasam?” para “quanto trabalho cabe na capacidade que existe?”. Uma percepção pode ser contestada. Um registro consistente sustenta a conversa.
 
 Decidi registrar, a partir do início do novo ciclo, cada demanda que passa pela minha mesa. Não para reclamar, mas para planejar. A conversa sobre limites e apoio vai acontecer com os dados na mão, depois de um ciclo completo da área.
 
-A percepção que causou o desconforto daquele dia é a mesma que mostrou o que medir. Quem não sente o problema, nem sabe onde procurar.
+A mesma percepção que revelou o problema mostrou o que medir. Quem vive o processo sabe onde procurar.
 
 ## Como a planilha foi desenhada
 
